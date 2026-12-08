@@ -21,7 +21,6 @@ Based at Curtin University, we develop and apply epidemiological methods, biosta
 
 ### Publication and citation profile
 
-<!-- OPENALEX_SUMMARY_START -->
 | Indexed author records | Publication credits | Citation credits |
 | :---: | :---: | :---: |
 | **19 of 24** | **1,643** | **180,394** |
