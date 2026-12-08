@@ -61,7 +61,7 @@ Meet the higher degree research students
 
 # Affiliations of lab leaders
 
-Gavin Pereira <sup>1,2,3,4,5</sup> <a href="https://orcid.org/0000-0003-3740-8117">ORCID</a> 
+Gavin Pereira <sup>1,2,4,5</sup> <a href="https://orcid.org/0000-0003-3740-8117">ORCID</a> 
 Gizachew Tessema <sup>1,3,5,6</sup> <a href="https://orcid.org/0000-0002-4784-8151">ORCID</a> 
 
 1. Curtin School of Population Health, Faculty of Health Sciences, Curtin University, Perth, Australia.
