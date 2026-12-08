@@ -3,70 +3,78 @@ type: page
 title: "Team"
 ---
 
-Meet the team's digital twins. Click on the Avatar images to see the research profiles <br>
+Based at Curtin University, the Epidemiology Research Lab brings together researchers, higher degree by research candidates, and consumer and community representatives. Our multidisciplinary team advances epidemiological methods and generates evidence to improve population health.
 
- <a href="https://gavinfpereira.github.io/"><img src="/assets/GP Avatar3.png" width="200" alt="Gavin Pereira"></a>  <a href="https://scholar.google.com/citations?hl=en&user=x61kRTgAAAAJ"><img src="/assets/GT Avatar.png" width="200" alt="Gizachew Tessema"></a><br>
-**Prof Gavin Pereira** and **Assoc Prof Gizachew Tessema** <br>
-Co-Heads of Epidemiology Research Lab
+## Research leadership
 
-<img src="/assets/TD Avatar.png" width="200" alt="Teya Duggleby"><br>
-**Ms Teya Duggleby** (Coordinator) <br>
+| **Co-Head** | **Co-Head** |
+| :--- | :--- |
+| **[Professor Gavin Pereira](https://profiles.curtin.edu.au/10539-gavin-pereira)**<br>Curtin University<br>Epidemiology, biostatistics and environmental health | **[Associate Professor Gizachew Tessema](https://profiles.curtin.edu.au/26392-gizachew-tessema)**<br>Curtin University<br>Perinatal and reproductive epidemiology |
 
-<a href="https://scholar.google.com/citations?user=ER0sUxwAAAAJ&hl=en&oi=ao"><img src="/assets/KW Avatar.png" width="200" alt="Kingsley Wong"></a><br>
-**Dr Kingsley Wong** (Senior Research Fellow) Machine Learning
+## Research team
 
-<a href="https://scholar.google.com/citations?hl=en&user=a-B2-84AAAAJ"><img src="/assets/EA Avatar.png" width="200" alt="Emmanuel Adewuyi"></a><br>
-**Dr Emmanuel Adewuyi** (Senior Research Fellow) Genomics  
+*Curtin University*
 
-<a href="https://scholar.google.com.au/citations?hl=en&user=Y3pG-UAAAAAJ"><img src="/assets/SD Avatar.png" width="200" alt="Sylvester Nyadanu"></a><br>
- **Dr Sylvester Nyadanu** (Senior Research Fellow) Environmental Health
+| Researcher | Research expertise |
+| :--- | :--- |
+| **[Dr Kingsley Wong](https://www.thekids.org.au/contact-us/our-people/w/dr-kingsley-wong/)**<br>Senior Research Fellow | Machine learning and prediction modelling |
+| **[Dr Emmanuel Adewuyi](https://profiles.curtin.edu.au/44770-emmanuel-adewuyi)**<br>NHMRC Investigator Fellow | Genomic epidemiology and statistical genetics |
+| **Dr Sylvester Nyadanu**<br>Senior Research Fellow | Environmental epidemiology |
+| **Daniel Gashaneh Belay**<br>Research staff and PhD candidate | See HDR research area below |
 
-<a href="https://scholar.google.com/citations?user=JGs1vkYAAAAJ&hl=en"><img src="/assets/AG Avatar.png" width="200" alt="Amanuel Gebremedhin"></a><br>
-**Dr Amanuel Gebremedhin** (Senior Research Fellow ECU) Reproductive Complications  
+## Research operations
 
- <br/> <a href="https://scholar.google.com/citations?hl=en&user=Pu3L9HkAAAAJ"><img src="/assets/AR Avatar.png" width="200" alt="Annette Regan"></a><br>   
-**Dr Annette Regan** (Adj Associate Professor Kaiser Permanente) Infectious disease
+**Ms Teya Duggleby** · Laboratory Coordinator, Curtin University
 
-<br/> <a href="https://scholar.google.com/citations?user=l47XlroAAAAJ&hl=en"><img src="/assets/BA Avatar.png" width="200" alt="Bereket Adema"></a>  
-**Dr Bereket Adema** (Senior Research Fellow Torrens University) Substance Use
+## Affiliated researchers
 
-Meet the higher degree research students
+| Researcher | Research expertise |
+| :--- | :--- |
+| **[Dr Amanuel Gebremedhin](https://www.ecu.edu.au/schools/nursing-and-midwifery/our-staff/profiles/research-fellow/dr-amanuel-gebremedhin)**<br>Vice-Chancellor’s Research Fellow<br>Edith Cowan University | Reproductive health and pregnancy complications |
+| **[Dr Bereket Adema](https://research.torrens.edu.au/en/persons/bereket-duko/)**<br>Senior Research Fellow<br>Torrens University Australia | Substance use |
 
-| Name | Role | Topic |
-| --------------- | --------------- | --------------- |
-| **Bereket Kefale** | PhD Candidate | Under-five mortality in the era of sustainable development goals in low- and middle-income countries: burden and trends |
-| **Tsegaye Haile** | PhD Candidate | Economic Burden of Adverse Perinatal Outcomes from Births to Age Five Years in Australia |
-| **Melaku Birhanu Alemu** | PhD Candidate | Stated preference research on reproductive and sexual health services for adolescents and young people: A discrete choice experiment |
-| **Kendalem Asmare** | PhD Candidate | Investigating trends and risk of prenatal and early life exposures on child development in Australia |
-| **Getaneh Baye Mulu** | PhD Candidate | Adverse Perinatal Outcomes in the Northern Territory: Evidence Synthesis, Risk Prediction, and Policy Recommendations |
-| **Daniel Gashaneh Belay** | PhD Candidate | TBA |
-| **Juliana Ramos Carneiro** | PhD Candidate | Early life exposures and risk of adverse neurological outcomes|
-| **Almaw Genet Yeshiwas** | PhD Candidate | Wellbeing of children vulnerable to health disparities in Western Australia |
-| **Tomas Yeheyis Ferede** | PhD Candidate | TBA |
-| **Anna-Lisa Baker** | PhD Candidate | Integrative evidence on the effects of ambient temperature and air pollution on adverse perinatal outcomes |
-| **Nicole Catalano** | PhD Candidate | The influence of maternal lifestyle practices throughout pregnancy on pregnancy, birth and neonatal outcomes |
-| **Barbara Zileni** | PhD Candidate | Effectiveness Midwife Led Continuity of Care (MLCC) Caseload Model: An Interventional Sequential Mixed Methods Study at Mchinji District Hospital, Malawi |
-| **Maha Shaya M Alshahrani** | PhD Candidate | Improving Vaginal Birth after Caesarean Prediction Models Using Machine Learning Techniques |
-| **Tongyang (Eric) Wu** | PhD Candidate | Long-term Exposure to Ambient Air Pollutants and the Risk of Metabolic Syndrome and Elevated White Blood Cell Count among Adults in Liangshan, China |
-| **Wei Shan (Cassandra) Chong** | PhD Candidate | Allergens, phenolic composition, and anti-microbial properties of Australian wattle seed species |
-| **Julian Harrison** | MPhil Candidate | Untangling the association between dementia and dementia: timing, population attributable fractions and risk modelling |
+## Higher degree by research candidates
 
-# Consumer and community representatives
+*Curtin University*
 
-* The lab acknowledges the valuable contributions from the following consumer and community representatives: Catherine Hughes, Hayley Hawkins, Katarina Barjaktarevic, Zoe Malski, Shirouz Elango
+| Candidate | Research area |
+| :--- | :--- |
+| **Bereket Kefale**<br>PhD | Under-five mortality in low- and middle-income countries |
+| **Tsegaye Haile**<br>PhD | Economic burden of adverse perinatal outcomes in early childhood |
+| **Melaku Birhanu Alemu**<br>PhD | Adolescent sexual and reproductive health service preferences |
+| **Kendalem Asmare Atalell**<br>PhD | Prenatal and early life exposures and child development |
+| **Getaneh Baye Mulu**<br>PhD | Perinatal epidemiology, risk prediction and policy in the Northern Territory |
+| **Daniel Gashaneh Belay**<br>PhD | Maternal healthcare utilisation and women’s preferences for maternal health services |
+| **Juliana Ramos Carneiro**<br>PhD | Early life exposures and neurological outcomes |
+| **Almaw Genet Yeshiwas**<br>PhD | Dietary quality, household material hardship and childhood mental health |
+| **Tomas Yeheyis Ferede**<br>PhD | Maternal and perinatal epidemiology |
+| **Anna-Lisa Baker**<br>PhD | Ambient temperature, air pollution and adverse perinatal outcomes |
+| **Nicole Catalano**<br>PhD | Maternal lifestyle and pregnancy, birth and neonatal outcomes |
+| **Barbara Zileni**<br>PhD | Midwife-led continuity of care in Malawi |
+| **Maha Shaya M Alshahrani**<br>PhD | Depression and dementia across the life course, attributable burden and risk modelling |
+| **Tongyang (Eric) Wu**<br>PhD | Ambient air pollution, metabolic syndrome and white blood cell counts |
+| **Wei Shan (Cassandra) Chong**<br>PhD | Allergens, phenolic composition and antimicrobial properties of Australian wattle seeds |
+| **Julian Harrison**<br>MPhil | Machine learning for prediction of vaginal birth after caesarean section |
 
-# Funders of the lab
 
-* Lab members are supported with funding from the National Health and Medical Research Council, the Health Effects Institute USA, Commonwealth of Australia - Australia Award, Australian Research Council, Raine Medical Research Foundation, Commonwealth of Australia - Research Training Program, Medical Research Future Fund.  
+## Consumer and community representatives
 
-# Affiliations of lab leaders
+We acknowledge the valuable contributions of the Epidemiology Research Lab Consumer Reference Group and the Immunisation Foundation of Australia.
 
-Gavin Pereira <sup>1,2,4,5</sup> <a href="https://orcid.org/0000-0003-3740-8117">ORCID</a> 
-Gizachew Tessema <sup>1,3,5,6</sup> <a href="https://orcid.org/0000-0002-4784-8151">ORCID</a> 
+## Research support
 
-1. Curtin School of Population Health, Faculty of Health Sciences, Curtin University, Perth, Australia.
-2. WHO Collaborating Centre for Climate Change and Health Impact Assessment, Perth, Australia.
-3. enAble Institute, Faculty of Health Sciences, Curtin University, Perth, Australia.
-4. Faculty of Medicine, Universitas Negeri Malang, Indonesia.
-5. Institute for Health Research, University of Notre Dame, Fremantle, Australia
-6. School of Population Health, College of Health, Adelaide University, Adelaide, Australia
+Lab members are supported by funding from the National Health and Medical Research Council, Medical Research Future Fund, Australian Research Council, Health Effects Institute (USA), Raine Medical Research Foundation, Australia Awards and the Australian Government Research Training Program.
+
+## Additional affiliations of the Co-Heads
+
+**Professor Gavin Pereira**
+
+- WHO Collaborating Centre for Climate Change and Health Impact Assessment, Perth, Australia
+- Faculty of Medicine, Universitas Negeri Malang, Indonesia
+- Institute for Health Research, University of Notre Dame Australia, Fremantle, Australia
+
+**Associate Professor Gizachew Tessema**
+
+- enAble Institute, Curtin University, Perth, Australia
+- Institute for Health Research, University of Notre Dame Australia, Fremantle, Australia
+- School of Population Health, College of Health, Adelaide University, Adelaide, Australia
