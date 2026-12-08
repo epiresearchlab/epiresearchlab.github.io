@@ -19,7 +19,7 @@ Based at Curtin University, we develop and apply epidemiological methods, biosta
 | :---: | :---: | :---: |
 | **24** members | **16** HDR candidates | **9** projects |
 
-### Publication and citation profile
+### Publications and citation profile
 
 | Indexed author records | Publication credits | Citation credits |
 | :---: | :---: | :---: |
