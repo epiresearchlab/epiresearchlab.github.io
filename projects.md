@@ -3,11 +3,39 @@ layout: page
 title: "Projects"
 ---
 
-| | | | 
-| --- | --- | --- | 
-| | | | 
-| **Fetal Futures - stillbirth prediction with AI** <br/> <a href="https://epiresearchlab.github.io/fetal futures"><img src="/assets/fetal futures icon.png" width="200" alt="Fetal futures program"></a>  | **Immunisations on Time** <br/> <a href="https://epiresearchlab.github.io/imms on time"><img src="/assets/imms on time icon.png" width="200" alt="Immunisations on time program"></a> | **Climate Change and Mental Health** <br/> <a href="https://epiresearchlab.github.io/climate and mental health"><img src="/assets/climate and mental health icon.png" width="200" alt="Climate change and mental health program"></a> |
-| | | |
-| **Perinatal prediction with machine learning** <br/> <a href="https://epiresearchlab.github.io/stillbirth machine learning"><img src="/assets/Stillbirth ML icon.png" width="200" alt="Prediction of stillbirth and perinatal morbidity with machine learning"></a> | **Interpregnancy intervals and family planning** <br/> <a href="https://epiresearchlab.github.io/ipi"><img src="/assets/ipi.png" width="250" alt="Interpregnancy intervals and family planning"></a> | **Discovery of the maternal biological clock** <br/> <a href="https://epiresearchlab.github.io/biological clock"><img src="/assets/biological clock.png" width="250" alt="Maternal biological clock"></a> | 
-| | | |
-| **Detecting breast cancers with AI** <br/>  <a href="https://epiresearchlab.github.io/breast cancer"><img src="/assets/breast cancer.png" width="600" alt="Detecting breast cancer with artificial intelligence"></a> | **Antenatal flu & pertussis vaccinnation** <br/> <a href="https://epiresearchlab.github.io/vaccination"><img src="/assets/vaccination.png" width="250" alt="Vaccination in pregnancy"></a> | **Environment, pollution & climate** <br/> <a href="https://epiresearchlab.github.io/environment"><img src="/assets/environment.png" width="350" alt="Environmental health"></a> | 
+Our research develops and applies epidemiological methods, linked population data and statistical learning to improve prevention, clinical decision making and population health. We work with health services, consumers and national and international research partners to translate evidence into practice.
+
+## Featured research programs
+
+| Program | Research focus |
+| :--- | :--- |
+| [<img src="/assets/fetal%20futures%20icon.png" width="125" alt="Fetal Futures">](https://epiresearchlab.github.io/fetal%20futures/) | **[Fetal Futures](https://epiresearchlab.github.io/fetal%20futures/)**<br>Stillbirth risk stratification<br><br>Developing and validating tools to identify pregnancies at increased risk of stillbirth, with a focus on clinical utility, equity and acceptability.<br><br><small>Medical Research Future Fund</small> |
+| [<img src="/assets/imms%20on%20time%20icon.png" width="125" alt="Immunisations on Time">](https://epiresearchlab.github.io/imms%20on%20time/) | **[Immunisations on Time](https://epiresearchlab.github.io/imms%20on%20time/)**<br>Precision public health and childhood immunisation<br><br>Using linked health records and predictive modelling to identify children at risk of delayed vaccination and prioritise families for targeted support.<br><br><small>WA Future Health Research and Innovation Fund · Boorloo Public Health Unit</small> |
+| [<img src="/assets/climate%20and%20mental%20health%20icon.png" width="125" alt="Climate Change and Mental Health">](https://epiresearchlab.github.io/climate%20and%20mental%20health/) | **[Climate Change and Mental Health](https://epiresearchlab.github.io/climate%20and%20mental%20health/)**<br>Environmental epidemiology and mental health<br><br>Investigating the effects of heat, bushfire smoke and dust on acute mental health outcomes and associated health service costs.<br><br><small>Collaboration with Harvard T.H. Chan School of Public Health</small> |
+
+## Research portfolio
+
+### Maternal, reproductive and child health
+
+| Project | Research focus |
+| :--- | :--- |
+| **[Perinatal risk prediction](https://epiresearchlab.github.io/stillbirth%20machine%20learning/)** | Applying machine learning to linked Australian birth records to predict stillbirth, preterm birth and low birth weight. |
+| **[Interpregnancy intervals and family planning](https://epiresearchlab.github.io/ipi/)** | Generating evidence to inform pregnancy spacing recommendations and improve maternal and child health outcomes. |
+| **[Maternal biological ageing](https://epiresearchlab.github.io/biological%20clock/)** | Investigating epigenetic measures of biological ageing and their relevance to pregnancy risks and outcomes. |
+| **[Vaccination in pregnancy](https://epiresearchlab.github.io/vaccination/)** | Evaluating the uptake, effectiveness and safety of influenza and pertussis vaccination during pregnancy. |
+
+### Environmental and climate epidemiology
+
+| Project | Research focus |
+| :--- | :--- |
+| **[Environment, pollution and climate](https://epiresearchlab.github.io/environment/)** | Quantifying the health effects of air pollution, temperature, climate and the built environment, with particular attention to vulnerable populations. |
+
+### Artificial intelligence in clinical care
+
+| Project | Research focus |
+| :--- | :--- |
+| **[Artificial intelligence in breast cancer screening](https://epiresearchlab.github.io/breast%20cancer/)** | Evaluating the diagnostic performance, economic implications and community acceptability of artificial intelligence in population mammography screening. |
+
+---
+
+For research collaborations and higher degree by research opportunities, see our [team](https://epiresearchlab.github.io/team/) and [opportunities](https://epiresearchlab.github.io/opportunities/) pages.
