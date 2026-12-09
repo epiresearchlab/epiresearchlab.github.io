@@ -55,7 +55,8 @@ Based at Curtin University, the Epidemiology Research Lab brings together resear
 | **Tongyang (Eric) Wu**<br>PhD | Ambient air pollution, metabolic syndrome and white blood cell counts |
 | **Wei Shan (Cassandra) Chong**<br>PhD | Allergens, phenolic composition and antimicrobial properties of Australian wattle seeds |
 | **Julian Harrison**<br>MPhil | Machine learning for prediction of vaginal birth after caesarean section |
-
+| **Fatima Noor**<br>PhD | Dementia genomics, biological mechanisms and aetiological heterogeneity |
+| **Habtamu Wagnew Abuhay**<br>PhD | Genomic and molecular mechanisms of neuroinflammation in dementia |
 
 ## Consumer and community representatives
 
@@ -63,7 +64,7 @@ We acknowledge the valuable contributions of the Epidemiology Research Lab Consu
 
 ## Research support
 
-Lab members are supported by funding from the National Health and Medical Research Council, Medical Research Future Fund, Australian Research Council, Health Effects Institute (USA), Raine Medical Research Foundation, Australia Awards and the Australian Government Research Training Program.
+Lab members are supported by funding from the Stan Perron Charitable Foundation, National Health and Medical Research Council, Medical Research Future Fund, Raine Medical Research Foundation Cockell Bequest, John Curtin Graduate Research Scholarships and the Australian Government Research Training Program.
 
 ## Additional affiliations of the Co-Heads
 
