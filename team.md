@@ -19,8 +19,8 @@ Based at Curtin University, the Epidemiology Research Lab brings together resear
 | :--- | :--- |
 | **[Dr Kingsley Wong](https://www.thekids.org.au/contact-us/our-people/w/dr-kingsley-wong/)**<br>Senior Research Fellow | Machine learning and prediction modelling |
 | **[Dr Emmanuel Adewuyi](https://profiles.curtin.edu.au/44770-emmanuel-adewuyi)**<br>NHMRC Investigator Fellow | Genomic epidemiology and statistical genetics |
-| **Dr Sylvester Nyadanu**<br>Senior Research Fellow | Environmental epidemiology |
-| **Daniel Gashaneh Belay**<br>Research staff and PhD candidate | See HDR research area below |
+| **[Dr Sylvester Nyadanu](https://profiles.curtin.edu.au/38308-sylvester-dodzi-nyadanu)**<br>Senior Research Fellow | Environmental epidemiology |
+| **[Daniel Gashaneh Belay](https://profiles.curtin.edu.au/46675-daniel-gashaneh-belay)**<br>Research Associate | Global health and qualitative methods |
 
 ## Research operations
 
@@ -64,7 +64,7 @@ We acknowledge the valuable contributions of the Epidemiology Research Lab Consu
 
 ## Research support
 
-Lab members are supported by funding from the Stan Perron Charitable Foundation, National Health and Medical Research Council, Medical Research Future Fund, Raine Medical Research Foundation Cockell Bequest, John Curtin Graduate Research Scholarships and the Australian Government Research Training Program.
+We gratefully acknowledge the generous support of the Stan Perron Charitable Foundation, National Health and Medical Research Council, Medical Research Future Fund, Raine Medical Research Foundation Cockell Bequest, John Curtin Graduate Research Scholarships and the Australian Government Research Training Program, which enable our research and the development of our next generation of researchers.
 
 ## Additional affiliations of the Co-Heads
 
