@@ -1,17 +1,21 @@
 ---
 layout: page
-title: "Collaborators"
+title: "Collaborators and Acknowledgement"
 ---
 
 ### Consumer and community reference group
-Our research is undertaken with the support of our Consumer and Community Reference Group members with lived experience with morbidities relevant to our research. The group volunteer their time to be actively engaged in our research from idea generation to implementation. See Team page. 
+We gratefully acknowledge the contributions of our Epidemiology Research Lab Consumer and Community Reference Group and the Immunisation Foundation of Australia (IFA). Our consumer and community representatives generously volunteer their time and share their lived experience, helping to shape our research from idea generation and study design through to translation and implementation. Their involvement ensures that our research remains relevant and responsive to community needs.
+
+### Acknowledgement of Country
+| | |
+| :--- | :--- |
+| <img src="/assets/kristy-indich-2025.webp" width="320" alt="Artwork by Kristy Indich, 2025"><br><small>Artwork © Kristy Indich, 2025. All rights reserved.</small> | We acknowledge the Traditional Custodians of the lands on which the Epidemiology Research Lab operates and across which our research is undertaken, including the Noongar, Gadigal, Larrakia, Arrernte, Warumungu, Jawoyn, Yolŋu and Tiwi peoples, and all other First Nations peoples across Australia.<br><br>We pay our respects to Elders past and present and recognise their enduring connections to Country, culture, community, land, waters and skies.<br><br>As epidemiologists committed to improving population health and advancing health equity, we recognise the importance of Indigenous knowledges, lived experience, self-determination and community leadership. We acknowledge the contributions of Aboriginal and Torres Strait Islander peoples to health research and commit to culturally respectful, inclusive and meaningful research that benefits communities and future generations. |
 
 ### Major international collaborators
-Major international collaborators are those with which we have held formal multi-institutional agreements
-* Yale School of Environmental Studies, Yale University
-* Centre for Fertility and Health, Norwegian Institute of Public Health
-* London School of Hygiene and Tropical Medicine
-* Harvard TH Chan School of Public Health
+* Harvard TH Chan School of Public Health, USA
+* Yale School of Environmental Studies, Yale University, USA
+* Centre for Fertility and Health, Norwegian Institute of Public Health, Norway
+* Institute for Health Metrics and Evaluation, University of Washington, USA
 
 ### Collaboration summary
 <img src="/assets/collaboration stats.JPG" width="680" alt="Collaboration statistics">  
