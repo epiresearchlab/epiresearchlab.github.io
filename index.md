@@ -50,13 +50,15 @@ Based at Curtin University, we develop and apply epidemiological methods, biosta
 <tr><td><a href="https://openalex.org/authors/A5051068397">Daniel Gashaneh Belay</a></td><td>126</td><td>2,038</td></tr>
 <tr><td><a href="https://openalex.org/authors/A5088089632">Juliana Ramos Carneiro</a></td><td>6</td><td>20</td></tr>
 <tr><td><a href="https://openalex.org/authors/A5094139558">Almaw Genet Yeshiwas</a></td><td>66</td><td>361</td></tr>
-<tr><td>Tomas Yeheyis Ferede</td><td colspan="2">Not verified</td></tr>
-<tr><td>Anna-Lisa Baker</td><td colspan="2">Not verified</td></tr>
 <tr><td><a href="https://openalex.org/authors/A5015779817">Nicole Catalano</a></td><td>9</td><td>8</td></tr>
 <tr><td><a href="https://openalex.org/authors/A5017136091">Barbara Zileni</a></td><td>3</td><td>66</td></tr>
 <tr><td><a href="https://openalex.org/authors/A5113388885">Maha Shaya M Alshahrani</a></td><td>10</td><td>56</td></tr>
-<tr><td>Tongyang (Eric) Wu</td><td colspan="2">Not verified</td></tr>
 <tr><td><a href="https://openalex.org/authors/A5066766376">Wei Shan (Cassandra) Chong</a></td><td>6</td><td>27</td></tr>
+<tr><td><a href="https://openalex.org/authors/A5101629422">Fatima Noor</a></td><td>181</td><td>2,427</td></tr>
+<tr><td><a href="https://openalex.org/authors/A5046389292">Habtamu Wagnew Abuhay</a></td><td>51</td><td>306</td></tr>  
+<tr><td>Tongyang (Eric) Wu</td><td colspan="2">Not verified</td></tr>
+<tr><td>Tomas Yeheyis Ferede</td><td colspan="2">Not verified</td></tr>
+<tr><td>Anna-Lisa Baker</td><td colspan="2">Not verified</td></tr>
 <tr><td>Julian Harrison</td><td colspan="2">Not verified</td></tr>
 </tbody>
 </table>
