@@ -8,17 +8,27 @@ We gratefully acknowledge the contributions of our Epidemiology Research Lab Con
 
 ### Acknowledgement of Country
 
-<img src="/assets/kristy-indich-2025.webp" width="280" align="right" hspace="20" alt="Artwork by Kristy Indich, 2025">
+<div style="display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start;">
 
-We acknowledge the Traditional Custodians of the lands on which the Epidemiology Research Lab operates and across which our research is undertaken, including the Noongar, Gadigal, Larrakia, Arrernte, Warumungu, Jawoyn, Yolŋu and Tiwi peoples, and all other First Nations peoples across Australia.
+<div style="flex:1 1 340px; min-width:0; text-align:left;">
 
-We pay our respects to Elders past and present and recognise their enduring connections to Country, culture, community, land, waters and skies.
+<p>We acknowledge the Traditional Custodians of the lands on which the Epidemiology Research Lab operates and across which our research is undertaken, including the Noongar, Gadigal, Larrakia, Arrernte, Warumungu, Jawoyn, Yolŋu and Tiwi peoples, and all other First Nations peoples across Australia.</p>
 
-As epidemiologists committed to improving population health and advancing health equity, we recognise the importance of Indigenous knowledges, lived experience, self-determination and community leadership. We acknowledge the contributions of Aboriginal and Torres Strait Islander peoples to health research and commit to culturally respectful, inclusive and meaningful research that benefits communities and future generations.
+<p>We pay our respects to Elders past and present and recognise their enduring connections to Country, culture, community, land, waters and skies.</p>
 
-<br clear="all">
+<p>As epidemiologists committed to improving population health and advancing health equity, we recognise the importance of Indigenous knowledges, lived experience, self-determination and community leadership. We acknowledge the contributions of Aboriginal and Torres Strait Islander peoples to health research and commit to culturally respectful, inclusive and meaningful research that benefits communities and future generations.</p>
 
-<p align="right"><small>Artwork © Kristy Indich, 2025. All rights reserved.</small></p>
+</div>
+
+<figure style="flex:0 1 280px; margin:0;">
+<img src="/assets/kristy-indich-2025.webp" alt="Artwork by Kristy Indich, 2025" style="width:100%; height:auto; display:block;">
+<figcaption style="text-align:center; font-size:0.75em; margin-top:8px;">
+Artwork © Kristy Indich, 2025.<br>
+All rights reserved.
+</figcaption>
+</figure>
+
+</div>
 
 ### Major international collaborators
 * Harvard TH Chan School of Public Health, USA
